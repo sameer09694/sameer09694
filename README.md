@@ -25,7 +25,7 @@ Administrator role.
 | **Version Control** | Git, GitHub |
 | **Monitoring** | Grafana, Nagios, Zabbix |
 | **Web Servers** | Apache, Nginx, SSL/TLS |
-| **Virtualization** | VMware, VirtualBox |
+| **Virtualization** | VMware, VirtualBox , Proxmox |
 | **Scripting** | Bash, Python |
 | **Networking & Security** | SSH, DNS, TCP/IP, System Hardening, Security Audits |
 
