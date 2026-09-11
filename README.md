@@ -3,6 +3,7 @@
 Pipeline Implementation, Infrastructure Automation, Docker, Kubernetes, Ansible, Terraform, Jenkins, Git, VMware, and Cloud
 Infrastructure Management. Looking for a challenging DevOps, Cloud Engineer, Site Reliability Engineer (SRE), or Linux
 Administrator role.
+
 - 💼 **Experience:** IT Executive at **Girnar Care Pvt. Ltd (CarDekho)** [09/2023 - present]
 - 🎓 **Education:** MCA from **Amity University Noida** | BA from **Pandit Deendayal Upadhyaya Shekhawati University**
 - 📜 **Certification:** Red Hat Certified System Administrator (RHCSA - EX200) | ID: 230-017-204
